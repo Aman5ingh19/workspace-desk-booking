@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Global color and typography enhancements */
+@layer base {
+  body {
+    @apply antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  button {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  input {
+    @apply transition-all duration-300 ease-in-out;
+  }
+}
+
+/* Utility classes for animations */
+@layer utilities {
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .glass-light {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+  }
+
+  .gradient-blue {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-600;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent;
+  }
+
+  .shadow-glow {
+    @apply shadow-lg shadow-blue-500/20;
+  }
+
+  .smooth-scale {
+    @apply transition-transform duration-300 ease-out;
+  }
+}
